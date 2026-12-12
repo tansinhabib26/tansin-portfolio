@@ -5,8 +5,9 @@ A responsive dark portfolio with purple accents, a professional headshot, and se
 ## Contents
 - `index.html` — portfolio content and page structure
 - `style.css` — responsive styling
-- `script.js` — mobile navigation and rotating career focus
-- `assets/tansin-habib.jpg` — professional portrait, compressed for fast mobile loading (original: `assets/tansin-habib.png`)
+- `script.js` — mobile navigation, typed role line, scroll reveal, progress bar and card glow (all off when the visitor prefers reduced motion)
+- `assets/tansin-habib-anime.jpg` — anime-style avatar used on the site (cel-shaded from the real photo)
+- `assets/tansin-habib.jpg` — professional portrait, used for link previews, compressed for fast mobile loading (original: `assets/tansin-habib.png`)
 - `assets/cv/` — web copies of the Full Stack and Data Centre CVs (phone number left out on purpose; the full versions go straight to employers)
 
 ## Run locally
