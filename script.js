@@ -1,63 +1,83 @@
+// UI behaviour that works with or without the 3D scene.
 document.documentElement.classList.add('js');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = document.documentElement;
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-// Mobile navigation
-const menuButton = document.querySelector('.menu-toggle');
-const nav = document.querySelector('.nav');
-menuButton?.addEventListener('click', () => {
-  const isOpen = nav.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-  menuButton.textContent = isOpen ? '✕' : '☰';
-});
-nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  nav.classList.remove('open');
-  menuButton?.setAttribute('aria-expanded', 'false');
-  if (menuButton) menuButton.textContent = '☰';
-}));
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// Typed role line
-const roles = ['Full Stack Developer', 'Frontend Developer', 'Data Centre Technician'];
-const roleText = document.getElementById('roleText');
-if (roleText && !reduceMotion) {
-  let i = 0, ch = roles[0].length, deleting = true;
-  const tick = () => {
-    const word = roles[i];
-    ch += deleting ? -1 : 1;
-    roleText.textContent = word.slice(0, ch);
-    let delay = deleting ? 40 : 75;
-    if (deleting && ch === 0) { deleting = false; i = (i + 1) % roles.length; delay = 300; }
-    else if (!deleting && ch === roles[i].length) { deleting = true; delay = 2200; }
-    if (!deleting && ch === 0) roleText.textContent = '';
-    setTimeout(tick, delay);
-  };
-  setTimeout(tick, 2200);
+// HUD: Helsinki clock, scroll %, active face
+const clock = document.getElementById('hudClock');
+const date = document.getElementById('hudDate');
+const fmtTime = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Helsinki', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+const fmtDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Helsinki' });
+function tickClock() {
+  const now = new Date();
+  clock.textContent = `HEL ${fmtTime.format(now)}`;
+  date.textContent = fmtDate.format(now).replaceAll('-', '.');
 }
+tickClock(); setInterval(tickClock, 1000);
 
-// Scroll reveal
-const revealEls = document.querySelectorAll('.reveal, .timeline-item');
-if ('IntersectionObserver' in window && !reduceMotion) {
-  const io = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  revealEls.forEach((el, n) => { el.style.transitionDelay = `${(n % 4) * 70}ms`; io.observe(el); });
-} else {
-  revealEls.forEach(el => el.classList.add('in'));
-}
-
-// Scroll progress bar
-const bar = document.querySelector('.scroll-progress');
-const onScroll = () => {
+const hudScroll = document.getElementById('hudScroll');
+const hudFace = document.getElementById('hudFace');
+const faceSections = [...document.querySelectorAll('[data-face]')].slice(0, 4);
+const dockItems = [...document.querySelectorAll('.dock-item')];
+const dockTargets = dockItems.map((a) => document.getElementById(a.dataset.target));
+function onScroll() {
   const max = document.documentElement.scrollHeight - innerHeight;
-  bar?.style.setProperty('--progress', max > 0 ? (scrollY / max).toFixed(4) : 0);
-};
+  const p = max > 0 ? Math.round((scrollY / max) * 100) : 0;
+  hudScroll.textContent = `SCROLL ${String(p).padStart(3, '0')}%`;
+  const mid = scrollY + innerHeight * 0.45;
+  let face = 0;
+  faceSections.forEach((s, i) => { if (s.offsetTop <= mid) face = i; });
+  hudFace.textContent = `FACE ${String(face).padStart(2, '0')}/03`;
+  let active = 0;
+  dockTargets.forEach((s, i) => { if (s && s.offsetTop <= mid) active = i; });
+  dockItems.forEach((a, i) => a.classList.toggle('active', i === active));
+}
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-// Cursor glow on skill cards (pointer devices only)
-if (matchMedia('(hover: hover)').matches) {
-  document.querySelectorAll('.skill-card').forEach(card => card.addEventListener('pointermove', e => {
-    const r = card.getBoundingClientRect();
-    card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-    card.style.setProperty('--my', `${e.clientY - r.top}px`);
-  }));
+// Reveal panels as they enter
+const glass = document.querySelectorAll('.glass');
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.08 });
+  glass.forEach((g) => io.observe(g));
+} else glass.forEach((g) => g.classList.add('in'));
+
+// Magnetic buttons and dock (mouse only)
+if (finePointer && !reduceMotion) {
+  document.querySelectorAll('.magnetic').forEach((el) => {
+    const strength = el.classList.contains('dock-item') ? 0.35 : 0.2;
+    el.addEventListener('pointermove', (e) => {
+      const r = el.getBoundingClientRect();
+      const x = e.clientX - (r.left + r.width / 2), y = e.clientY - (r.top + r.height / 2);
+      el.style.transform = `translate(${x * strength}px, ${y * strength}px)${el.classList.contains('dock-item') ? ' scale(1.12)' : ''}`;
+    });
+    el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+  });
 }
+
+// 3D avatar badge: tilt toward the pointer, or with the phone's motion
+const avatar = document.getElementById('avatar3d');
+if (avatar && !reduceMotion) {
+  const tilt = (x, y) => { avatar.style.setProperty('--ry', `${x * 28}deg`); avatar.style.setProperty('--rx', `${-y * 22}deg`); };
+  if (finePointer) addEventListener('pointermove', (e) => tilt(e.clientX / innerWidth - 0.5, e.clientY / innerHeight - 0.5), { passive: true });
+  addEventListener('deviceorientation', (e) => {
+    if (e.gamma == null) return;
+    tilt(Math.max(-1, Math.min(1, e.gamma / 45)) * 0.5, Math.max(-1, Math.min(1, (e.beta - 45) / 45)) * 0.5);
+  }, { passive: true });
+}
+
+// Recruiter quick view: plain, fast, every detail, no 3D
+const quick = document.getElementById('quickToggle');
+quick.setAttribute('aria-pressed', String(root.classList.contains('quick')));
+quick.addEventListener('click', () => {
+  const on = !root.classList.contains('quick');
+  try { localStorage.setItem('th-quick', on ? '1' : '0'); } catch (e) {}
+  const url = new URL(location.href);
+  url.searchParams.delete('quick'); url.searchParams.delete('3d');
+  if (on) url.searchParams.set('quick', '');
+  location.href = url.toString().replace('quick=', 'quick');
+});
