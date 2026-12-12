@@ -11,7 +11,7 @@ nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => 
   if (menuButton) menuButton.textContent = '☰';
 }));
 document.getElementById('year').textContent = new Date().getFullYear();
-const roles = ['Data Centre Operations', 'IT Infrastructure & Support', 'Cloud & DevOps', 'AI & Automation'];
+const roles = ['Full Stack Developer', 'Frontend Developer', 'Data Centre Technician'];
 let roleIndex = 0;
 const roleText = document.getElementById('roleText');
 if (roleText) setInterval(() => {
