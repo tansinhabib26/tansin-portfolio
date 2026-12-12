@@ -10,7 +10,7 @@ A 3D portfolio. A translucent obsidian monolith floats in deep space, and the ca
 - `script.js`: HUD clock and scroll readouts, reveal, magnetic dock and buttons, avatar tilt, quick view toggle
 - `src/monolith.js`: the Three.js scene (source)
 - `assets/js/monolith.js`: the bundled scene. It's built from `src/` and only loaded when the 3D view is used.
-- `assets/cv/`: web copies of the Full Stack and Data Centre CVs. The phone number is left out on purpose.
+- `assets/cv/`: web copies of the CVs. `Tansin_Habib_CV.pdf` is the data centre technician CV (behind the "Download CV" buttons); the other is the Full Stack CV. The phone number is left out on purpose.
 - `assets/og-image.png`: preview image for LinkedIn and other link shares
 - `assets/ttt-taxi-preview.jpg`: TTT TAXI Ride view screenshot
 
