@@ -1,30 +1,38 @@
-# Tansin Habib — Portfolio Website
+# Tansin Habib — Portfolio
 
-A responsive dark portfolio with purple accents, a professional headshot, and sections for About, Skills, Experience, Projects, Education, and Contact.
+Live: https://tansinhabib26.github.io/tansin-portfolio/
 
-## Contents
-- `index.html` — portfolio content and page structure
-- `style.css` — responsive styling
-- `script.js` — mobile navigation, typed role line, scroll reveal, progress bar and card glow (all off when the visitor prefers reduced motion)
-- `assets/tansin-habib-anime.jpg` — anime-style avatar used on the site (cel-shaded from the real photo)
-- `assets/tansin-habib.jpg` — professional portrait, used for link previews, compressed for fast mobile loading (original: `assets/tansin-habib.png`)
-- `assets/cv/` — web copies of the Full Stack and Data Centre CVs (phone number left out on purpose; the full versions go straight to employers)
+A 3D portfolio. A translucent obsidian monolith floats in deep space, and the camera orbits it as you scroll. Each face shows one project as a hologram with live shader previews. The page is built for recruiters first. The hero gives a 10-second skim (role, location, availability, CVs, top three projects). Each project reads as a short case study (problem, approach, result, metrics). A **Quick view** button switches off the 3D for a plain, fast page.
 
-## Run locally
-Open `index.html` in a browser.
+## How it works
+- `index.html`: all content, SEO, Open Graph and JSON-LD tags
+- `style.css`: layout, glass panels, HUD, dock, 2D fallback, quick view
+- `script.js`: HUD clock and scroll readouts, reveal, magnetic dock and buttons, avatar tilt, quick view toggle
+- `src/monolith.js`: the Three.js scene (source)
+- `assets/js/monolith.js`: the bundled scene. It's built from `src/` and only loaded when the 3D view is used.
+- `assets/cv/`: web copies of the Full Stack and Data Centre CVs. The phone number is left out on purpose.
+- `assets/og-image.png`: preview image for LinkedIn and other link shares
+- `assets/ttt-taxi-preview.jpg`: TTT TAXI Ride view screenshot
 
-## Publish with GitHub Pages
-1. Create a repository, for example `tansin-portfolio`.
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+## When the 3D scene is skipped
+The page shows a light CSS-only monolith instead when any of these is true:
+- the visitor prefers reduced motion
+- WebGL isn't available
+- the device reports low memory or Data Saver
+- Quick view is on
 
-## Featured projects
-- **TTT TAXI** — github.com/tansinhabib26/ttt-taxi · live demo tansinhabib26.github.io/ttt-taxi/
-- **Data Centre Operations Demo** — github.com/tansinhabib26/datacentre-monitoring-demo
-- **AI-Based Phishing Detection in Email** — bachelor's thesis, github.com/tansinhabib26/AI-Based-Phishing-Detection-in-Email
+You can test it with `?2d`, `?3d` or `?quick` in the URL.
+
+## Rebuild the 3D scene
+```bash
+npm install
+npm run build   # writes assets/js/monolith.js
+npm run serve   # http://localhost:8765
+```
+When you change CSS or JS, bump the `?v=` number in `index.html` so phones don't keep an old cached copy.
+
+## Publish
+GitHub Pages serves `main` from the repository root, so merging to `main` publishes the site.
 
 ## Keeping it in sync
 The text on this site matches the two master CVs and the LinkedIn profile. When a fact changes (dates, licence, skills), update all three together.
-
-The website uses Google Fonts; if offline, it falls back to system sans-serif fonts.
