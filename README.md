@@ -19,7 +19,7 @@ Open `index.html` in a browser.
 4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
 
 ## Featured projects
-- **TTT TAXI** — github.com/tansinhabib26/ttt-taxi (live demo link to be added; search `LIVE DEMO` in `index.html`)
+- **TTT TAXI** — github.com/tansinhabib26/ttt-taxi · live demo tansinhabib26.github.io/ttt-taxi/
 - **Data Centre Operations Demo** — github.com/tansinhabib26/datacentre-monitoring-demo
 - **AI-Based Phishing Detection in Email** — bachelor's thesis, github.com/tansinhabib26/AI-Based-Phishing-Detection-in-Email
 
