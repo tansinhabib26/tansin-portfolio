@@ -81,3 +81,13 @@ quick.addEventListener('click', () => {
   if (on) url.searchParams.set('quick', '');
   location.href = url.toString().replace('quick=', 'quick');
 });
+
+// Hide the header while scrolling down, show it when scrolling up or near the top
+const topbar = document.querySelector('.topbar');
+let lastY = scrollY;
+addEventListener('scroll', () => {
+  const y = scrollY, down = y > lastY + 4, up = y < lastY - 4;
+  if (y < 80 || up) topbar.classList.remove('hide');
+  else if (down && !reduceMotion) topbar.classList.add('hide');
+  if (down || up) lastY = y;
+}, { passive: true });
