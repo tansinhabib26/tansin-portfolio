@@ -3,10 +3,15 @@
     pip install reportlab
     python3 tools/cv/build_cvs.py
 
+For a private copy with a phone number (never commit it), run:
+
+    python3 tools/cv/build_cvs.py --phone "+358 ..." --out ~/cv-private
+
 Each JSON file holds one CV: a header and a list of sections. A block is either
 a "para" or a "bullet", and its text may use <b>...</b> for bold. Edit the JSON,
 run the script and commit both the JSON and the PDF.
 """
+import argparse
 import json
 from pathlib import Path
 
@@ -47,10 +52,13 @@ def footer(canvas, doc):
     canvas.restoreState()
 
 
-def build(src: Path):
+def build(src: Path, out_dir: Path, phone: str = ''):
     cv = json.loads(src.read_text(encoding='utf-8'))
     h = cv['header']
-    out = ROOT / 'assets' / 'cv' / cv['file']
+    out = out_dir / cv['file']
+    if phone:
+        first = h['contact'][0].split(' · ')
+        h['contact'][0] = ' · '.join([first[0], phone] + first[1:])
     doc = SimpleDocTemplate(str(out), pagesize=A4, leftMargin=MARGIN, rightMargin=MARGIN,
                             topMargin=MARGIN, bottomMargin=MARGIN + 6,
                             title=cv['pdf_title'], subject=cv['pdf_subject'], author=cv['pdf_author'],
@@ -81,9 +89,14 @@ def build(src: Path):
         if group:
             story.append(KeepTogether(group))
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
-    print('wrote', out.relative_to(ROOT))
+    print('wrote', out)
 
 
 if __name__ == '__main__':
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--phone', default='', help='add a phone number after the city (private copies only)')
+    ap.add_argument('--out', type=Path, default=ROOT / 'assets' / 'cv', help='output folder')
+    args = ap.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
     for f in sorted(HERE.glob('*.json')):
-        build(f)
+        build(f, args.out, args.phone)
