@@ -1,0 +1,217 @@
+{
+ "file": "Tansin_Habib_CV_Full_Stack_Developer.pdf",
+ "pdf_title": "Tansin Habib – CV",
+ "pdf_subject": "Junior Full Stack Developer | TypeScript · React · Node.js · PostgreSQL",
+ "pdf_author": "Tansin Habib",
+ "header": {
+  "name": "TANSIN HABIB",
+  "title": "Junior Full Stack Developer | TypeScript · React · Node.js · PostgreSQL",
+  "contact": [
+   "Vantaa, Finland · tansin2425@gmail.com",
+   "linkedin.com/in/tansin-habib-08bba32a7 · github.com/tansinhabib26",
+   "tansinhabib26.github.io/tansin-portfolio"
+  ],
+  "summary": "International professional working in Finland since 2022 · Works fully in English · Unrestricted right to work in Finland · Available to start immediately · Hybrid work in Helsinki"
+ },
+ "sections": [
+  {
+   "title": "PROFILE",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "ICT engineering graduate (Bachelor of Engineering, Centria University of Applied Sciences, 2026) building with TypeScript, React and Node.js, with PostgreSQL and AWS fundamentals. I recently built TTT TAXI, a multi-company taxi booking web app for the Finnish market, drawing on my own experience running a taxi business. My 856-hour IT internship taught me to test live products across devices and languages and to work closely with developers to find, document and verify fixes. Careful about quality and automated testing, comfortable with Git and CI, and keen to grow into a full stack role owning features from idea to production. I also build with LLMs: Myth, my browser AI agent, runs a tool-calling loop across Claude, ChatGPT, Gemini and local Ollama models, and PuhuTansin is an AI Finnish teacher I built for my own YKI exam preparation."
+    }
+   ]
+  },
+  {
+   "title": "TECHNICAL SKILLS",
+   "blocks": [
+    {
+     "type": "bullet",
+     "text": "<b>Front end:</b> React, TypeScript, JavaScript, Vite, Leaflet maps, Figma, accessibility and cross-device testing"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Back end and data:</b> Node.js, Supabase (PostgreSQL, Auth, Realtime), SQL, row level security, Python, C/C++"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Testing and delivery:</b> Vitest, Playwright, Git, GitHub Actions CI, GitHub Pages"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>AI and LLMs:</b> tool-calling agent loops, LLM APIs (Anthropic Claude, OpenAI, Gemini), local models with Ollama, Anthropic SDK, prompt design, structured JSON output"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Cloud and systems:</b> AWS fundamentals, Linux command line, networking fundamentals (TCP/IP, DNS, DHCP)"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Ways of working:</b> issue tracking, clear technical documentation, working with designers and developers in English"
+    }
+   ]
+  },
+  {
+   "title": "PROJECTS",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>TTT TAXI</b> · Personal project · Dec 2026 · github.com/tansinhabib26/ttt-taxi"
+    },
+    {
+     "type": "bullet",
+     "text": "Uber-style taxi platform for Finland with rider, driver and dispatcher views, shaped by my day-to-day work as a taxi entrepreneur."
+    },
+    {
+     "type": "bullet",
+     "text": "React, TypeScript and Vite front end with Leaflet/OpenStreetMap maps, available in Finnish, Swedish and English."
+    },
+    {
+     "type": "bullet",
+     "text": "Supabase back end (PostgreSQL, Auth, Realtime): each taxi company is its own tenant, kept apart with row level security."
+    },
+    {
+     "type": "bullet",
+     "text": "Fixed price shown before booking with 13.5% VAT included, following Finnish taxi rules."
+    },
+    {
+     "type": "bullet",
+     "text": "86 automated tests (Vitest unit tests, database tests in PGlite, Playwright end-to-end tests with axe accessibility checks), run by GitHub Actions; deployed on GitHub Pages (live demo: tansinhabib26.github.io/ttt-taxi)."
+    },
+    {
+     "type": "bullet",
+     "text": "Built with AI-assisted development (Claude Code) as a learning project; I documented the architecture and rebuild steps."
+    },
+    {
+     "type": "para",
+     "text": "<b>Myth AI agent</b> · Personal project · Dec 2026 · github.com/tansinhabib26/myth-ai"
+    },
+    {
+     "type": "bullet",
+     "text": "Browser AI agent that plans, calls tools and reads the results in a loop, with Claude, ChatGPT, Gemini, local Ollama or any OpenAI-compatible model."
+    },
+    {
+     "type": "bullet",
+     "text": "Hand-written agent loop in React 19 and TypeScript: 8-step limit, stop button, tool errors fed back to the model, and a Trace panel showing every model and tool call with timings."
+    },
+    {
+     "type": "bullet",
+     "text": "Four tools (calculator with its own parser, no eval; Wikipedia search; time; notes), Compare mode for side-by-side answers and an offline demo mode; API keys stay in the browser."
+    },
+    {
+     "type": "bullet",
+     "text": "13 Vitest tests and a Playwright check with mocked APIs in GitHub Actions; live on GitHub Pages (tansinhabib26.github.io/myth-ai). Built with AI-assisted development."
+    },
+    {
+     "type": "para",
+     "text": "<b>PuhuTansin, AI Finnish teacher</b> · Personal project · Dec 2026 · github.com/tansinhabib26/puhutansin"
+    },
+    {
+     "type": "bullet",
+     "text": "Web app for learning Finnish with an LLM tutor: an A1 beginner course and a 12-week intensive towards B1, built around the Finnish YKI language test."
+    },
+    {
+     "type": "bullet",
+     "text": "Chat role-plays with corrections, YKI-style speaking, writing, reading and listening tasks graded on the 1–6 scale, spaced-repetition flashcards, and text-to-speech and speech-to-text with the Web Speech API."
+    },
+    {
+     "type": "bullet",
+     "text": "Vanilla JavaScript with no build step; the model answers in structured JSON that is rendered as text only. Runs as a Claude artifact or as a static site on GitHub Pages (tansinhabib26.github.io/puhutansin) with the user’s own API key. Built with AI-assisted development."
+    },
+    {
+     "type": "para",
+     "text": "<b>AI-Based Phishing Detection in Email</b> · Bachelor's thesis, Centria · 2025 · github.com/tansinhabib26/AI-Based-Phishing-Detection-in-Email"
+    },
+    {
+     "type": "bullet",
+     "text": "Deep learning (LSTM and BERT) in Python with TensorFlow/Keras to classify emails as phishing or legitimate; the LSTM model reached 98.75% accuracy on the test data."
+    }
+   ]
+  },
+  {
+   "title": "EXPERIENCE",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>Entrepreneur, Taxi Services</b> · TT Corp, Finland · Sep 2025 – present"
+    },
+    {
+     "type": "bullet",
+     "text": "Run my own taxi business: customer service, bookings, scheduling and invoicing."
+    },
+    {
+     "type": "bullet",
+     "text": "Day-to-day knowledge of how Finnish taxi work runs, which shaped the TTT TAXI project."
+    },
+    {
+     "type": "para",
+     "text": "<b>IT Intern</b> · Tutors Finland Oy, Finland · Oct 2024 – Apr 2025"
+    },
+    {
+     "type": "bullet",
+     "text": "Completed 856 internship hours across three digital products: Kiosko Amanda, Nedu AI and Tulab."
+    },
+    {
+     "type": "bullet",
+     "text": "Tested features across devices, screen sizes and languages, and ran accessibility checks."
+    },
+    {
+     "type": "bullet",
+     "text": "Identified, reproduced and documented technical issues, reported them to developers and followed up until resolved."
+    },
+    {
+     "type": "bullet",
+     "text": "Worked in a cross-functional team with developers and designers, communicating findings clearly in English."
+    },
+    {
+     "type": "para",
+     "text": "<b>Production, industrial and site work in Finland</b> · Mar 2022 – Aug 2025"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Production Worker</b>, Snellman, Pietarsaari: shift work in a food production plant with strict hygiene and safety procedures."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Industrial Pressure Washing</b>, SOL, Kannus: operated industrial equipment following manufacturer and safety instructions."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Construction Cleaner</b>, Tampereen Siivous, Tampere: worked on active construction sites with daily safety requirements."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Industrial, Office and School Cleaner</b>, PCS Kokkola and Siskon Siivous Helsinki: followed site procedures and schedules in a team."
+    }
+   ]
+  },
+  {
+   "title": "EDUCATION",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>Bachelor of Engineering, Information Technology (ICT)</b> · Centria University of Applied Sciences, Finland · Completed Feb 2026 · 240 ECTS"
+    }
+   ]
+  },
+  {
+   "title": "CERTIFICATIONS AND LICENCES",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Occupational Safety Card (Työturvallisuuskortti) · Valttikortti · Hygiene Passport (Hygieniapassi) · Driving licence (A, B)"
+    }
+   ]
+  },
+  {
+   "title": "LANGUAGES",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "English (fluent, full professional proficiency) · Bengali (native) · Finnish (basic, actively learning towards YKI B1)"
+    }
+   ]
+  }
+ ]
+}
