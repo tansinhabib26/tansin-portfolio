@@ -1,0 +1,213 @@
+{
+ "file": "Tansin_Habib_CV_Data_Centre_Technician.pdf",
+ "pdf_title": "Tansin Habib – CV",
+ "pdf_subject": "ICT Engineering Graduate | Seeking Data Centre Technician roles",
+ "pdf_author": "Tansin Habib",
+ "header": {
+  "name": "TANSIN HABIB",
+  "title": "ICT Engineering Graduate | Seeking Data Centre Technician roles",
+  "contact": [
+   "Vantaa, Finland · tansin2425@gmail.com",
+   "linkedin.com/in/tansin-habib-08bba32a7 · github.com/tansinhabib26",
+   "tansinhabib26.github.io/tansin-portfolio"
+  ],
+  "summary": "International professional working in Finland since 2022 · Unrestricted right to work in Finland · Available for on-call and 24/7 shifts · Driving licence (A, B) · Can start immediately"
+ },
+ "sections": [
+  {
+   "title": "PROFILE",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "ICT engineering graduate (Bachelor of Engineering, Centria University of Applied Sciences, 2026) with a foundation in server hardware, networking and Linux, and Python for scripting. 856-hour IT internship identifying, documenting and following up technical issues through to resolution. Built a data centre monitoring demo with ASHRAE-based alarms, technician runbooks and an IoT rack sensor over MQTT, and deployed TTT TAXI, a web platform with a PostgreSQL database, CI pipeline and error monitoring. Four years of hands-on shift work on Finnish production floors and industrial sites, handling equipment safely and following strict procedures. Reliable on night, weekend and on-call shifts, careful with records, and motivated to build a career in data centre operations."
+    }
+   ]
+  },
+  {
+   "title": "TECHNICAL SKILLS",
+   "blocks": [
+    {
+     "type": "bullet",
+     "text": "<b>Hardware:</b> server components (CPU, RAM, storage, power supplies), rack-mounted equipment, equipment handling, structured cabling basics"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Linux and scripting:</b> Linux command line, Python, Bash basics, Git"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Networking:</b> TCP/IP, IP addressing, DNS, DHCP, LAN/WAN fundamentals, switches and routers basics"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Operations:</b> ticket-based issue tracking, documentation and runbook-style notes, asset and inventory accuracy, shift handover"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Cloud, data and delivery:</b> AWS fundamentals, PostgreSQL/SQL, GitHub Actions CI, GitHub Pages hosting, error monitoring (Sentry)"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Safety:</b> occupational safety, hazard awareness, following site procedures in industrial environments"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Currently developing:</b> fibre optic cabling, DCIM tools, Kubernetes basics"
+    }
+   ]
+  },
+  {
+   "title": "PROJECTS",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>Data Centre Operations Demo</b> · Personal project · 2026 · github.com/tansinhabib26/datacentre-monitoring-demo"
+    },
+    {
+     "type": "bullet",
+     "text": "Monitoring console for an 8-rack data hall: inlet/outlet temperature heatmap, humidity and dew point, A/B feed power, UPS and generator, CRAC units and PUE."
+    },
+    {
+     "type": "bullet",
+     "text": "ASHRAE TC 9.9-based alarms with acknowledge, escalate and clear, a runbook for every alarm, an event log and fault drills (CRAC failure, utility outage, PDU overload, hot spot, dry air)."
+    },
+    {
+     "type": "bullet",
+     "text": "ESP32 / Raspberry Pi rack sensor publishing temperature and humidity as JSON over MQTT, with a Python simulator for running without hardware."
+    },
+    {
+     "type": "bullet",
+     "text": "Technician night-shift simulator: ticket queue with smart-hands disk swap, rack and stack, fibre cross-connect, PDU trip and a PDU change with MOP and rollback, scored on safety, accuracy and SLA."
+    },
+    {
+     "type": "bullet",
+     "text": "Walkable 3D data hall (Three.js) where I practise rack and stack and cabling tickets shown in hand close-ups, plus a Practice tab with step-by-step drills."
+    },
+    {
+     "type": "bullet",
+     "text": "Live: tansinhabib26.github.io/datacentre-monitoring-demo/dashboard/ and /datahall-3d/"
+    },
+    {
+     "type": "para",
+     "text": "<b>TTT TAXI</b> · Personal project · Dec 2026 · github.com/tansinhabib26/ttt-taxi"
+    },
+    {
+     "type": "bullet",
+     "text": "Taxi booking platform for Finland, built with AI-assisted development as a learning project."
+    },
+    {
+     "type": "bullet",
+     "text": "Live on GitHub Pages (tansinhabib26.github.io/ttt-taxi); every push runs an automated GitHub Actions pipeline (lint, type checks, 86 tests)."
+    },
+    {
+     "type": "bullet",
+     "text": "PostgreSQL database (Supabase) with row level security that keeps each taxi company's data separate, tested against the real schema."
+    },
+    {
+     "type": "bullet",
+     "text": "Error monitoring hook (Sentry), automated dependency updates (Dependabot), GDPR data export and delete, and a production readiness checklist."
+    },
+    {
+     "type": "para",
+     "text": "<b>Myth AI agent</b> · Personal project · Dec 2026 · github.com/tansinhabib26/myth-ai"
+    },
+    {
+     "type": "bullet",
+     "text": "Browser AI agent that calls tools in a loop with Claude, ChatGPT, Gemini or local Ollama models, with a trace of every step; tested in GitHub Actions and live on GitHub Pages. Built with AI-assisted development."
+    },
+    {
+     "type": "para",
+     "text": "<b>PuhuTansin, AI Finnish teacher</b> · Personal project · Dec 2026 · github.com/tansinhabib26/puhutansin"
+    },
+    {
+     "type": "bullet",
+     "text": "Web app with an A1 course and a 12-week YKI programme that I built to improve my Finnish for work in Finland, with an LLM tutor, flashcards and speech practice; live on GitHub Pages. Built with AI-assisted development."
+    },
+    {
+     "type": "para",
+     "text": "<b>AI-Based Phishing Detection in Email</b> · Bachelor's thesis, Centria · 2025 · github.com/tansinhabib26/AI-Based-Phishing-Detection-in-Email"
+    },
+    {
+     "type": "bullet",
+     "text": "Deep learning (LSTM and BERT) in Python with TensorFlow/Keras to classify emails as phishing or legitimate; the LSTM model reached 98.75% accuracy on the test data."
+    }
+   ]
+  },
+  {
+   "title": "EXPERIENCE",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>IT Intern</b> · Tutors Finland Oy, Finland · Oct 2024 – Apr 2025"
+    },
+    {
+     "type": "bullet",
+     "text": "Completed 856 internship hours across three digital products: Kiosko Amanda, Nedu AI and Tulab."
+    },
+    {
+     "type": "bullet",
+     "text": "Identified, reproduced and documented technical issues, logged them for developers and followed up until resolved."
+    },
+    {
+     "type": "bullet",
+     "text": "Kept clear, accurate records of findings and communicated them to the team in English."
+    },
+    {
+     "type": "para",
+     "text": "<b>Entrepreneur, Taxi Services</b> · TT Corp, Finland · Sep 2025 – present"
+    },
+    {
+     "type": "bullet",
+     "text": "Run my own taxi business: scheduling, records, invoicing and service issues, often on night and weekend shifts."
+    },
+    {
+     "type": "para",
+     "text": "<b>Production, industrial and site work in Finland</b> · Mar 2022 – Aug 2025"
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Production Worker</b>, Snellman, Pietarsaari: shift work in a production plant with strict hygiene and safety procedures."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Industrial Pressure Washing</b>, SOL, Kannus: operated industrial equipment following manufacturer and safety instructions."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Construction Cleaner</b>, Tampereen Siivous, Tampere: worked on active construction sites with daily safety requirements."
+    },
+    {
+     "type": "bullet",
+     "text": "<b>Industrial, Office and School Cleaner</b>, PCS Kokkola and Siskon Siivous Helsinki: shift-based site work to schedules in a team."
+    }
+   ]
+  },
+  {
+   "title": "EDUCATION",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "<b>Bachelor of Engineering, Information Technology (ICT)</b> · Centria University of Applied Sciences, Finland · Completed Feb 2026 · 240 ECTS"
+    }
+   ]
+  },
+  {
+   "title": "CERTIFICATIONS AND LICENCES",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "Occupational Safety Card (Työturvallisuuskortti) · Valttikortti · Hygiene Passport (Hygieniapassi) · Driving licence (A, B)"
+    }
+   ]
+  },
+  {
+   "title": "LANGUAGES",
+   "blocks": [
+    {
+     "type": "para",
+     "text": "English (fluent, full professional proficiency) · Bengali (native) · Finnish (basic, actively learning towards YKI B1)"
+    }
+   ]
+  }
+ ]
+}

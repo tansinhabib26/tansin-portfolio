@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#050811">
   <title>Tansin Habib · Junior Full Stack Developer · Helsinki area</title>
-  <meta name="description" content="Tansin Habib: junior full stack developer (TypeScript, React, Node.js, PostgreSQL) and ICT engineering graduate in Vantaa, Finland. Creator of TTT TAXI and the Myth AI agent. Open to work, Helsinki area.">
+  <meta name="description" content="Tansin Habib: junior full stack developer (TypeScript, React, Node.js, PostgreSQL) and ICT engineering graduate in Vantaa, Finland. Creator of TTT TAXI, the Myth AI agent and PuhuTansin, an AI Finnish teacher. Open to work, Helsinki area.">
   <link rel="canonical" href="https://tansinhabib26.github.io/tansin-portfolio/">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Tansin Habib">
@@ -23,7 +23,7 @@
    "url":"https://tansinhabib26.github.io/tansin-portfolio/","email":"mailto:tansin2425@gmail.com",
    "address":{"@type":"PostalAddress","addressLocality":"Vantaa","addressCountry":"FI"},
    "alumniOf":{"@type":"CollegeOrUniversity","name":"Centria University of Applied Sciences"},
-   "knowsAbout":["TypeScript","React","Node.js","PostgreSQL","Supabase","Playwright","Agentic AI","LLM tool calling","Linux","Networking","Data centre operations"],
+   "knowsAbout":["TypeScript","React","Node.js","PostgreSQL","Supabase","Playwright","Agentic AI","LLM tool calling","AI tutoring apps","Linux","Networking","Data centre operations"],
    "sameAs":["https://www.linkedin.com/in/tansin-habib-08bba32a7/","https://github.com/tansinhabib26"]}
   </script>
   <script>
@@ -75,7 +75,7 @@
     </a>
     <div class="top-actions">
       <button class="quick-toggle" id="quickToggle" type="button" aria-pressed="false" title="Plain, fast view with every detail and no 3D"><svg class="ic"><use href="#i-bolt"/></svg><span>Quick view</span></button>
-      <a class="cv-mini" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=8" target="_blank" rel="noopener">CV <svg class="ic"><use href="#i-down"/></svg></a>
+      <a class="cv-mini" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=9" target="_blank" rel="noopener">CV <svg class="ic"><use href="#i-down"/></svg></a>
     </div>
   </header>
 
@@ -94,8 +94,8 @@
         </ul>
         <div class="cta-row">
           <a class="btn btn-primary magnetic" href="https://tansinhabib26.github.io/ttt-taxi/" target="_blank" rel="noopener">Try TTT TAXI live <svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=8" target="_blank" rel="noopener">CV · Full Stack <svg class="ic"><use href="#i-down"/></svg></a>
-          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Data_Centre_Technician.pdf?v=8" target="_blank" rel="noopener">CV · Data Centre <svg class="ic"><use href="#i-down"/></svg></a>
+          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=9" target="_blank" rel="noopener">CV · Full Stack <svg class="ic"><use href="#i-down"/></svg></a>
+          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Data_Centre_Technician.pdf?v=9" target="_blank" rel="noopener">CV · Data Centre <svg class="ic"><use href="#i-down"/></svg></a>
           <a class="btn btn-ghost magnetic" href="mailto:tansin2425@gmail.com">Email me <svg class="ic"><use href="#i-mail"/></svg></a>
         </div>
         <ol class="top3" aria-label="Top projects">
@@ -196,10 +196,38 @@
       </article>
     </section>
 
-    <section class="panel" id="thesis" data-face data-face-index="4" data-side="right">
+    <section class="panel" id="puhutansin" data-face data-face-index="4" data-side="right">
       <article class="glass case">
         <header class="case-head">
-          <p class="mono kicker">PROJECT 04 // BACHELOR’S THESIS // CENTRIA 2025</p>
+          <p class="mono kicker">PROJECT 04 // AI LANGUAGE TUTOR // DEC 2026</p>
+          <h2>PuhuTansin</h2>
+          <p class="case-lede">An AI Finnish teacher web app with an A1 beginner course and a 12-week intensive towards B1, with speaking practice and YKI exam prep. <i>Puhu</i> means “speak”.</p>
+        </header>
+        <a class="preview" href="https://tansinhabib26.github.io/puhutansin/" target="_blank" rel="noopener" aria-label="Open the PuhuTansin live demo"><span class="preview-bar"><i></i><i></i><i></i><span class="mono">tansinhabib26.github.io/puhutansin</span></span><img src="assets/puhutansin-preview.jpg" alt="PuhuTansin daily plan with YKI exam countdown, skill meters and the week’s study blocks" width="1200" height="844" loading="lazy"><span class="preview-cta mono">OPEN LIVE DEMO</span></a>
+        <dl class="metrics">
+          <div><dt>2</dt><dd>courses: A1 and A2 → B1</dd></div>
+          <div><dt>12</dt><dd>week YKI programme</dd></div>
+          <div><dt>1–6</dt><dd>YKI-scale AI grading</dd></div>
+          <div><dt>0</dt><dd>build steps or dependencies</dd></div>
+        </dl>
+        <div class="psr">
+          <div><h3 class="mono">PROBLEM</h3><p>I’m preparing for the YKI Finnish test while driving a taxi. I needed short daily practice that corrects my mistakes and grades me the way YKI raters do.</p></div>
+          <div><h3 class="mono">APPROACH</h3><p>A daily plan with grammar lessons, chat role-plays (taxi customer, health centre, Kela, job interview) with red-pen corrections, and YKI-style speaking, writing, reading and listening tasks. Prompts ask the LLM for structured JSON, rendered as text only.</p></div>
+          <div><h3 class="mono">RESULT</h3><p>Two courses with spaced-repetition flashcards, text-to-speech and speech-to-text, and a level check. It runs as a Claude artifact, or as a static site where you add your own API key. Without AI, the A1 course, flashcards and plan still work.</p></div>
+        </div>
+        <p class="honest">Built with AI-assisted development as a learning project, for my own Finnish study.</p>
+        <div class="tags"><span>LLM tutoring</span><span>Structured JSON output</span><span>JavaScript</span><span>Web Speech API</span><span>Spaced repetition</span><span>Accessibility</span></div>
+        <div class="links">
+          <a class="btn btn-primary magnetic" href="https://tansinhabib26.github.io/puhutansin/" target="_blank" rel="noopener">Try PuhuTansin live <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a class="btn magnetic" href="https://github.com/tansinhabib26/puhutansin" target="_blank" rel="noopener">Code on GitHub <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel" id="thesis" data-face data-face-index="5" data-side="left">
+      <article class="glass case">
+        <header class="case-head">
+          <p class="mono kicker">PROJECT 05 // BACHELOR’S THESIS // CENTRIA 2025</p>
           <h2>AI-Based Phishing Detection</h2>
           <p class="case-lede">My bachelor’s thesis: deep learning models that classify emails as phishing or legitimate.</p>
         </header>
@@ -215,16 +243,16 @@
       </article>
     </section>
 
-    <section class="panel wide" id="about" data-face data-face-index="5" data-side="center">
+    <section class="panel wide" id="about" data-face data-face-index="6" data-side="center">
       <div class="glass">
-        <p class="mono kicker">05 // ABOUT</p>
+        <p class="mono kicker">06 // ABOUT</p>
         <h2>Software I know first-hand.</h2>
         <div class="two-col">
           <div class="prose">
             <p>I’m an ICT engineering graduate from Centria University of Applied Sciences (Bachelor of Engineering, completed February 2026, 240 ECTS). I like building software that solves problems I know first-hand.</p>
             <p>In my 856-hour IT internship at Tutors Finland, I tested three live products across devices and languages and worked with developers until each issue was fixed. I care about quality, tests and clear documentation.</p>
             <p>Alongside web development, I’m building a path into data centre operations. Four years of shift work on Finnish production floors and industrial sites taught me to follow strict safety procedures and work reliably on nights and weekends.</p>
-            <p>I’ve lived and worked in Finland since 2022. I work fully in English, I’m learning Finnish, and I have an unrestricted right to work here.</p>
+            <p>I’ve lived and worked in Finland since 2022. I work fully in English, I’m learning Finnish (I built <a href="#puhutansin">PuhuTansin</a> to practise for the YKI test), and I have an unrestricted right to work here.</p>
           </div>
           <dl class="metrics stack">
             <div><dt>856h</dt><dd>IT internship</dd></div>
@@ -246,7 +274,7 @@
 
     <section class="panel wide" id="experience">
       <div class="glass">
-        <p class="mono kicker">06 // EXPERIENCE</p>
+        <p class="mono kicker">07 // EXPERIENCE</p>
         <h2>Work that shaped how I operate.</h2>
         <ol class="timeline">
           <li><p class="mono when">SEP 2025 — PRESENT</p><h3>Entrepreneur, Taxi Services <span>· TT Corp, Finland</span></h3><ul><li>Run my own taxi business: customer service, bookings, scheduling, records and invoicing, often on night and weekend shifts.</li><li>Day-to-day knowledge of how Finnish taxi work runs, which shaped the TTT TAXI project.</li></ul></li>
@@ -264,15 +292,15 @@
 
     <section class="panel wide" id="contact">
       <div class="glass contact">
-        <p class="mono kicker"><span class="pulse"></span>07 // OPEN TO WORK · AVAILABLE NOW</p>
+        <p class="mono kicker"><span class="pulse"></span>08 // OPEN TO WORK · AVAILABLE NOW</p>
         <h2>Hiring a junior developer in the Helsinki area?</h2>
         <p>I’m looking for a junior full stack or frontend developer role, and I’m also open to data centre technician roles, including shift and on-call work.</p>
         <div class="cta-row">
           <a class="btn btn-primary magnetic" href="mailto:tansin2425@gmail.com?subject=Junior%20developer%20role">Email me <svg class="ic"><use href="#i-mail"/></svg></a>
           <a class="btn magnetic" href="https://www.linkedin.com/in/tansin-habib-08bba32a7/" target="_blank" rel="noopener">LinkedIn <svg class="ic"><use href="#i-arrow"/></svg></a>
           <a class="btn magnetic" href="https://github.com/tansinhabib26" target="_blank" rel="noopener">GitHub <svg class="ic"><use href="#i-arrow"/></svg></a>
-          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=8" target="_blank" rel="noopener">CV · Full Stack <svg class="ic"><use href="#i-down"/></svg></a>
-          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Data_Centre_Technician.pdf?v=8" target="_blank" rel="noopener">CV · Data Centre <svg class="ic"><use href="#i-down"/></svg></a>
+          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Full_Stack_Developer.pdf?v=9" target="_blank" rel="noopener">CV · Full Stack <svg class="ic"><use href="#i-down"/></svg></a>
+          <a class="btn magnetic" href="assets/cv/Tansin_Habib_CV_Data_Centre_Technician.pdf?v=9" target="_blank" rel="noopener">CV · Data Centre <svg class="ic"><use href="#i-down"/></svg></a>
         </div>
         <p class="mono email-line">tansin2425@gmail.com</p>
       </div>
