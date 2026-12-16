@@ -10,9 +10,11 @@ A 3D portfolio. A translucent obsidian monolith floats in deep space, and the ca
 - `script.js`: HUD clock and scroll readouts, reveal, magnetic dock and buttons, avatar tilt, quick view toggle
 - `src/monolith.js`: the Three.js scene (source)
 - `assets/js/monolith.js`: the bundled scene. It's built from `src/` and only loaded when the 3D view is used.
-- `assets/cv/`: web copies of the CVs. `Tansin_Habib_CV.pdf` is the data centre technician CV (behind the "Download CV" buttons); the other is the Full Stack CV. The phone number is left out on purpose.
+- `assets/cv/`: web copies of the Full Stack and Data Centre CVs. The phone number is left out on purpose.
+- `tools/cv/`: the CV sources. Each CV is a JSON file; `python3 tools/cv/build_cvs.py` (needs `reportlab`) rebuilds the PDFs in `assets/cv/`. When you change a CV, bump the `?v=` number on the CV links in `index.html`.
 - `assets/og-image.png`: preview image for LinkedIn and other link shares
 - `assets/ttt-taxi-preview.jpg`: TTT TAXI Ride view screenshot
+- `assets/puhutansin-preview.jpg`: PuhuTansin daily plan screenshot
 
 ## When the 3D scene is skipped
 The page shows a light CSS-only monolith instead when any of these is true:

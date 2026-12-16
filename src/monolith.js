@@ -53,8 +53,8 @@ monolith.add(edges);
 const FACES = [
   { title: 'TANSIN HABIB', kicker: 'ID // 00', lines: ['JUNIOR FULL STACK DEVELOPER', 'ICT ENGINEER · BENG 2026', 'VANTAA · FINLAND'], metric: '856H', metricLabel: 'IT INTERNSHIP', type: 0 },
   { title: 'TTT TAXI', kicker: 'PROJECT // 01', lines: ['RIDER · DRIVER · DISPATCH', 'REACT · TYPESCRIPT · SUPABASE', 'FI · SV · EN'], metric: '86', metricLabel: 'AUTOMATED TESTS', type: 1 },
-  { title: 'DATA CENTRE OPS', kicker: 'PROJECT // 02', lines: ['8-RACK DATA HALL CONSOLE', 'ASHRAE ALARMS · RUNBOOKS', 'ESP32 SENSOR OVER MQTT'], metric: '5', metricLabel: 'FAULT DRILLS', type: 2 },
-  { title: 'PHISHING AI', kicker: 'THESIS // 03', lines: ['LSTM + BERT CLASSIFIERS', 'PYTHON · TENSORFLOW', 'CENTRIA · 2025'], metric: '98.75%', metricLabel: 'TEST ACCURACY', type: 3 },
+  { title: 'MYTH AI AGENT', kicker: 'PROJECT // 02', lines: ['TOOL-CALLING AGENT LOOP', 'CLAUDE · CHATGPT · GEMINI · OLLAMA', 'LIVE TRACE · COMPARE MODE'], metric: '5', metricLabel: 'AI PROVIDERS, 1 CHAT', type: 3 },
+  { title: 'DATA CENTRE OPS', kicker: 'PROJECT // 03', lines: ['8-RACK DATA HALL CONSOLE', 'ASHRAE ALARMS · RUNBOOKS', '3D HALL · PRACTICE TICKETS'], metric: '5', metricLabel: 'FAULT DRILLS', type: 2 },
 ];
 
 function faceTexture(f, avatar) {
